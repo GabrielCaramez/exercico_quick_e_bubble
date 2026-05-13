@@ -133,5 +133,9 @@ int main(void) {
 
     fclose(csv);
 
+    printf("\nPressione ENTER para sair...\n");
+    fflush(stdout);
+    getchar();
+
     return 0;
 }

@@ -1,5 +1,5 @@
 tamanho,algoritmo,tempo_segundos,ordenado
-1000,Bubble Sort,0.002220,sim
-1000,Quick Sort,0.000098,sim
-10000,Bubble Sort,0.303518,sim
-10000,Quick Sort,0.001218,sim
+1000,Bubble Sort,0.002230,sim
+1000,Quick Sort,0.000100,sim
+10000,Bubble Sort,0.295683,sim
+10000,Quick Sort,0.001191,sim
